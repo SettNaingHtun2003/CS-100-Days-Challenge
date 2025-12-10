@@ -1,0 +1,105 @@
+Sat Nov 15 07:20:16 AM +0630 2025
+    1  date
+    2  ls
+    3  ls Downloads/
+    4  ls home/redhair/
+    5  ls /
+    6  ls ~
+    7  pwd
+    8  cd Desktop/
+    9  mkdir cs_100_days_challenge
+   10  ls
+   11  cd cs_100_days_challenge/
+   12  mkdir ls_folder
+   13  cd ls_folder/
+   14  ls ..
+   15  ls ../..
+   16  cd /
+   17  ls
+   18  ls -l
+   19  ls -a
+   20  ls -al
+   21  ls -lS
+   22  ls -lhS
+   23  ls -lt
+   24  cd ~
+   25  ls
+   26  cd Desktop/
+   27  ls
+   28  cd cs_100_days_challenge/
+   29  touch ls_file1.txt ls_file2.txt ls_file3.txt ls_file4.py ls_file5.html ls_file6.kt
+   30  ls
+   31  clear
+   32  cd ls_folder/
+   33  ls
+   34  ls *.txt
+   35  cd ..
+   36  ls ls_folder/*.*
+   37  clear
+   38  history
+   39  cleasr
+   40  clear
+   41  ls -lt
+   42  clear
+   43  cd ls_folder/
+   44  clear
+   45  ls -lt
+   46  ls
+   47  cd  Desktop/
+   48  ls
+   49  cd cs_100_days_challenge/
+   50  ls
+   51  cd ls_folder/
+   52  ls
+   53  touch ls_file7.txt ls_file8.css
+   54  ls
+   55  clear
+   56  ls -lt
+   57  cd
+   58  ls
+   59  cd Desktop/
+   60  ls
+   61  cd cs_100_days_challenge/
+   62  ls
+   63  cd ls_folder/
+   64  clear
+   65  ls
+   66  ls -lS
+   67  ls -lhS
+   68  clear
+   69  ls -lS
+   70  ls -lS > out.txt
+   71  ls
+   72  cat out.txt
+   73  clear
+   74  ls
+   75  cd .
+   76  cd ..
+   77  ls
+   78  cd ..
+   79  ls
+   80  clea
+   81  clear
+   82  ls
+   83  touch hello_world.txt
+   84  mkdir hello
+   85  mkdir hi
+   86  clear
+   87  ls -d */
+   88  clear
+   89  ls -d *
+   90  clear
+   91  ls -d
+   92  clear
+   93  ls -d */
+   94  clear
+   95  cd cs_100_days_challenge/ls_folder/
+   96  ls
+   97  clear
+   98  ls
+   99  touch ls_file_day6.txt
+  100  ls
+  101  date > ls_file_day6.txt 
+  102  cat ls_file_day6.txt 
+  103  clear
+  104  history >> ls_file_day6.txt 

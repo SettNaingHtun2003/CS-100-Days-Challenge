@@ -1,0 +1,10 @@
+total 0
+-rw-rw-r-- 1 redhair redhair 0 Nov 14 07:39 ls_file1.txt
+-rw-rw-r-- 1 redhair redhair 0 Nov 14 07:39 ls_file2.txt
+-rw-rw-r-- 1 redhair redhair 0 Nov 14 07:39 ls_file3.txt
+-rw-rw-r-- 1 redhair redhair 0 Nov 14 07:39 ls_file4.py
+-rw-rw-r-- 1 redhair redhair 0 Nov 14 07:39 ls_file5.html
+-rw-rw-r-- 1 redhair redhair 0 Nov 14 07:39 ls_file6.kt
+-rw-rw-r-- 1 redhair redhair 0 Nov 14 07:54 ls_file7.txt
+-rw-rw-r-- 1 redhair redhair 0 Nov 14 07:54 ls_file8.css
+-rw-rw-r-- 1 redhair redhair 0 Nov 15 07:06 out.txt

@@ -1,0 +1,3 @@
+Hello World!
+I'm trying the best.
+This is the new content of vim file 1.

@@ -1,0 +1,506 @@
+    1  date
+    2  ls
+    3  ls Downloads/
+    4  ls home/redhair/
+    5  ls /
+    6  ls ~
+    7  pwd
+    8  cd Desktop/
+    9  mkdir cs_100_days_challenge
+   10  ls
+   11  cd cs_100_days_challenge/
+   12  mkdir ls_folder
+   13  cd ls_folder/
+   14  ls ..
+   15  ls ../..
+   16  cd /
+   17  ls
+   18  ls -l
+   19  ls -a
+   20  ls -al
+   21  ls -lS
+   22  ls -lhS
+   23  ls -lt
+   24  cd ~
+   25  ls
+   26  cd Desktop/
+   27  ls
+   28  cd cs_100_days_challenge/
+   29  touch ls_file1.txt ls_file2.txt ls_file3.txt ls_file4.py ls_file5.html ls_file6.kt
+   30  ls
+   31  clear
+   32  cd ls_folder/
+   33  ls
+   34  ls *.txt
+   35  cd ..
+   36  ls ls_folder/*.*
+   37  clear
+   38  history
+   39  cleasr
+   40  clear
+   41  ls -lt
+   42  clear
+   43  cd ls_folder/
+   44  clear
+   45  ls -lt
+   46  ls
+   47  cd  Desktop/
+   48  ls
+   49  cd cs_100_days_challenge/
+   50  ls
+   51  cd ls_folder/
+   52  ls
+   53  touch ls_file7.txt ls_file8.css
+   54  ls
+   55  clear
+   56  ls -lt
+   57  cd
+   58  ls
+   59  cd Desktop/
+   60  ls
+   61  cd cs_100_days_challenge/
+   62  ls
+   63  cd ls_folder/
+   64  clear
+   65  ls
+   66  ls -lS
+   67  ls -lhS
+   68  clear
+   69  ls -lS
+   70  ls -lS > out.txt
+   71  ls
+   72  cat out.txt
+   73  clear
+   74  ls
+   75  cd .
+   76  cd ..
+   77  ls
+   78  cd ..
+   79  ls
+   80  clea
+   81  clear
+   82  ls
+   83  touch hello_world.txt
+   84  mkdir hello
+   85  mkdir hi
+   86  clear
+   87  ls -d */
+   88  clear
+   89  ls -d *
+   90  clear
+   91  ls -d
+   92  clear
+   93  ls -d */
+   94  clear
+   95  cd cs_100_days_challenge/ls_folder/
+   96  ls
+   97  clear
+   98  ls
+   99  touch ls_file_day6.txt
+  100  ls
+  101  date > ls_file_day6.txt 
+  102  cat ls_file_day6.txt 
+  103  clear
+  104  history >> ls_file_day6.txt 
+  105  cat ls_file_day6.txt 
+  106  cd
+  107  ls
+  108  cd Desktop/cs_100_days_challenge/ls
+  109  clear
+  110  pwd
+  111  cd Desktop/cs_100_days_challenge/cd_folder/
+  112  ls
+  113  cd My\ Folder/
+  114  mkdir cat_folder
+  115  cd cat_folder/
+  116  clear
+  117  touch cat-file1.txt
+  118  touch cat-file2.txt
+  119  clera
+  120  clear
+  121  ls
+  122  clear
+  123  ls
+  124  clear
+  125  ls
+  126  date > cat-file.txt
+  127  pwd > cat-file2.txt
+  128  cat cat-file.txt
+  129  cat cat-file2.txt 
+  130  cat cat-file.txt cat-file2.txt 
+  131  ls
+  132  cat cat-file3.txt 
+  133  cat -s cat-file3.txt 
+  134  clear
+  135  ls
+  136  cat cat-fileclear
+  137  clear
+  138  ls
+  139  cat cat-file.txt cat-file2.txt cat-file3.txt 
+  140  touch cat-file4.txt
+  141  cat cat-file.txt cat-file2.txt cat-file3.txt > cat-file4.txt
+  142  cat cat-file4.txt 
+  143  cat cat-file2.txt 
+  144  clear
+  145  cat cat-file.txt >> cat-file4.txt 
+  146  cat cat-file4.txt 
+  147  cat cat-file.txt 
+  148  cat cat-file.txt >> cat-file4.txt
+  149  cat cat-file4.txt 
+  150  cat cat-file.txt > cat-file4.txt
+  151  cat cat-file4.txt 
+  152  clear
+  153  mkdir command_history
+  154  touch day7.txt
+  155  cd command_histories/
+  156  touch day7.txt
+  157  ls
+  158  history > day7.txt 
+  159  cat day7.txt 
+  160  clear
+  161  date > day7.txt 
+  162  cat day7.txt 
+  163  history >> day7.txt 
+  164  cat day7.txt 
+  165  mkdir mkdir_folder
+  166  cd mkdir_folder/
+  167  mkdir 'My Languages'
+  168  mkdir "My Projects"
+  169  mkdir Linux\ Tutorials
+  170  ls
+  171  mkdir 'My Labs' 'My Notes'
+  172  ls
+  173  mkdir Linux\ Tutorials/chapter1
+  174  ls Linux\ Tutorials/
+  175  mkdir Linux\ Tutorials/chapter2
+  176  ls Linux\ Tutorials/
+  177  mkdir Linux\ Tutorials/chapter{3,4,5}
+  178  ls Linux\ Tutorials/
+  179  mkdir Linux\ Tutorials/{notes,commands}
+  180  ls Linux\ Tutorials/
+  181  mkdir Java\ Tutorials/chapter1
+  182  mkdir -p Java\ Tutorails/chapter{1,2,3}
+  183  ls 
+  184  ls Java\ Tutorails/
+  185  mkdir -pv React\ Project/{src,component,nodes}
+  186  cd ..
+  187  ls
+  188  cd command_histories/
+  189  touch day8.txt
+  190  ls
+  191  date > day8.txt
+  192  history >> day8.txt
+  193  cat day8.txt 
+  194  mkdir delete_folder
+  195  ls
+  196  rmdir delete_folder/
+  197  ls
+  198  mkdir java/ kotlin/ javascript/ python/
+  199  ls
+  200  rmdir java/ kotlin/ javascript/ python
+  201  ls
+  202  mkdir english/ japanese/ thai
+  203  ls
+  204  mkdir english/chapter1
+  205  ls
+  206  ls english/
+  207  touch english/chapter1/lesson1.txt
+  208  ls english/chapter1/
+  209  ls
+  210  touch japanese/chapter1
+  211  ls japanese/
+  212  ls
+  213  rm -r english
+  214  ls
+  215  rm -r thai
+  216  ls
+  217  clear
+  218  ls
+  219  mkdir languages/
+  220  ls
+  221  mkdir languages/english/chapter1
+  222  mkdir -p languages/english/chapter`
+  223  q
+  224  clear
+  225  exit
+  226  ls
+  227  mkdir -p languages/english/chapter1/
+  228  ls
+  229  ls languages/
+  230  ls languages/english/
+  231  rmdir languages/english/chapter1/
+  232  ls
+  233  ls languages/
+  234  ls languages/english/
+  235  ls -R languages/
+  236  mkdir languages/english/vocab/
+  237  ls -R languages/
+  238  rmdir -p languages/english/vocab/
+  239  ls
+  240  pwd
+  241  cd ..
+  242  ls
+  243  cd command_histories/
+  244  ls
+  245  touch day9.txt
+  246  ls
+  247  date > day9.txt 
+  248  history >> day9.txt 
+  249  cat day9.txt 
+  250  clear
+  251  mkdir cp_folder
+  252  date > cp_file1.txt
+  253  ls
+  254  cat cp_file1.txt 
+  255  ls
+  256  cd cp_folder/
+  257  ls
+  258  cp cp_file1.txt cp_file2.txt 
+  259  ls
+  260  cat cp_file2.txt 
+  261  ls
+  262  cat >> cp_file1.txt 
+  263  cat cp_file1.txt 
+  264  cat >> cp_file1.txt 
+  265  cat cp_file1.txt 
+  266  cat > cp_file1.txt 
+  267  cat cp_file1.txt 
+  268  clear
+  269  ls
+  270  cat cp_file1.txt 
+  271  cat cp_file2.txt 
+  272  cp cp_file1.txt cp_file2.txt 
+  273  cat cp_file2.txt 
+  274  mkdir cp_dir1/
+  275  ls
+  276  cat > cp_file3.txt
+  277  ls
+  278  cat cp_file3.txt 
+  279  cat > cp_file3.txt 
+  280  cat cp_file3.txt 
+  281  cp cp_file1.txt cp_dir1/
+  282  ls cp_dir1/
+  283  cp cp_file2.txt cp_file3.txt cp_dir1/
+  284  ls -R
+  285  cd ..
+  286  touch cs_file.txt
+  287  ls -R
+  288  clear
+  289  ls
+  290  cat > cs_file.txt 
+  291  cat cs_file.txt 
+  292  ls
+  293  cp cs_100_days_challenge/cs_file.txt cs_100_days_challenge/cp_folder/cp_dir1/
+  294  clear
+  295  ls
+  296  cp cs_100_days_challenge/cs_file.txt cs_100_days_challenge/cp_folder/cp_dir1
+  297  cat cs_file.txt 
+  298  clear
+  299  touch day10.txt
+  300  date > day10.txt 
+  301  history >> day10.txt 
+  302  cat day10.txt 
+  303  clear
+  304  cd ..
+  305  mkdir mv_folder
+  306  ls
+  307  touch mv_test_file1.txt
+  308  cd mv_folder/
+  309  ls
+  310  cat mv_test_file1.txt 
+  311  cat > mv_test_file1.txt 
+  312  ls
+  313  mv mv_test_file1.txt  mv_file1.txt
+  314  ls
+  315  mkdir mv_dir
+  316  ls
+  317  mv mv_file1.txt mv_dir/
+  318  ls
+  319  cat >  mv_file2.txt
+  320  ls
+  321  mv mv_file2.txt mv_file1.txt 
+  322  ls
+  323  ls -R
+  324  ls
+  325  cat mv_file1.txt 
+  326  cat > mv_file1.txt 
+  327  ls
+  328  mv mv_file1.txt mv_dir/
+  329  ls mv_dir/
+  330  cat mv_dir/mv_file1.txt 
+  331  clear
+  332  date > mv_file1.txt
+  333  ls
+  334  cat mv_file1.txt 
+  335  mv mv_file1.txt mv_dir/
+  336  ls -R
+  337  cat mv_dir/mv_file1.txt 
+  338  cat > mv_file1.txt
+  339  ls
+  340  mv -i mv_file1.txt mv_dir/
+  341  ls
+  342  cat mv_dir/mv_file1.txt 
+  343  clear
+  344  ls
+  345  mkdir mv_dir2
+  346  ls
+  347  mv mv_dir mv_dir2/
+  348  ls
+  349  ls mv_dir2/
+  350  ls
+  351  touch mv_file{2,3}.txt
+  352  ls
+  353  mv mv_dir2/ mv_dir3/
+  354  ls
+  355  ls mv_dir3/
+  356  ls
+  357  clear
+  358  ls
+  359  mv mv_file{2,3}.txt mv_dir3/
+  360  ls
+  361  ls -R
+  362  ls
+  363  ls mv_dir3/
+  364  cd mv_dir3/
+  365  ls
+  366  mv * ..
+  367  ls
+  368  cd ..
+  369  ls
+  370  clear
+  371  ls
+  372  mkdir mv_dir4
+  373  ls
+  374  ls mv_dir3
+  375  touch mv_dir3_file1.txt mv_dir3_file2.txt
+  376  ls
+  377  mv mv_dir3/* mv_dir4/
+  378  ls mv_dir4
+  379  ls mv_dir3
+  380  clear
+  381  ls
+  382  cd ..
+  383  ls
+  384  cd command_histories/
+  385  ls
+  386  date > day11.txt
+  387  history >> day11.txt
+  388  cat day11.txt 
+  389  clear
+  390  cd
+  391  ls
+  392  cd Desktop/
+  393  ls
+  394  cd cs_100_days_challenge/
+  395  ls
+  396  mkdir less_folder
+  397  ls
+  398  touch less_folder/less_file1.txt
+  399  ls less_folder/
+  400  cd less_folder/
+  401  ls
+  402  cat less_file1.txt 
+  403  clear
+  404  less less_file1.txt 
+  405  cat less_file1.txt 
+  406  clear
+  407  cat less_file1.txt 
+  408  less less_file1.txt 
+  409  clear
+  410  cd ..
+  411  ls
+  412  cd command_histories/
+  413  ls
+  414  touch day12.txt
+  415  ls
+  416  date > day12.txt 
+  417  history >> day12.txt 
+  418  less day12.txt 
+  419  clear
+  420  cd
+  421  ls
+  422  cd Desktop/
+  423  ls
+  424  cd cs_100_days_challenge/
+  425  ls
+  426  ls command_histories/
+  427  clear
+  428  cd ..
+  429  ls
+  430  cd cs_100_days_challenge/
+  431  ls
+  432  mkdir touch_file1.txt
+  433  ls
+  434  rm -r touch_file1.txt/
+  435  ls
+  436  clear
+  437  mkdir touch_folder
+  438  touch touch_file1.txt
+  439  cat > touch_file1.txt 
+  440  ls -lh touch_file1.txt 
+  441  touch touch_file1.txt 
+  442  ls -lh touch_file1.txt 
+  443  mv touch_file1.txt touch_folder/
+  444  ls
+  445  cd touch_folder/
+  446  ls
+  447  cd .
+  448  cd ..
+  449  ls
+  450  mkdir nano_folder
+  451  touch nano_folder/nano_file1.txt
+  452  ls nano_folder/
+  453  nano nano_file1.txt
+  454  less nano_file1.txt 
+  455  clear
+  456  cat nano_file1.txt 
+  457  ls
+  458  ls touch_folder/
+  459  cat touch_folder/touch_file1.txt 
+  460  clear
+  461  ls
+  462  mv nano_file1.txt nano_folder/
+  463  ls
+  464  ls nano_folder/
+  465  cat nano_folder/
+  466  cat nano_folder/nano_file1.txt 
+  467  clear
+  468  cd command_histories/
+  469  date > day13.txt
+  470  history >> day13.txt 
+  471  cat day13.txt 
+  472  clear
+  473  ls
+  474  cd Desktop/cs_100_days_challenge/command_histories/
+  475  ls
+  476  cd ..
+  477  ls
+  478  clear
+  479  mkdir vi_vim_folder
+  480  cd vi_vim_folder/
+  481  vi vi_file1.txt
+  482  cd Desktop/cs_100_days_challenge/
+  483  ls
+  484  cd vi_vim_folder/
+  485  ls
+  486  vi vi_file1.txt
+  487  vim -V
+  488  sudo apt install vim
+  489  vim -V
+  490  clear
+  491  vim -v
+  492  cd Desktop/cs_100_days_challenge/
+  493  ls
+  494  cd vi_vim_folder/
+  495  ls
+  496  vim vim_file1.txt
+  497  cat vim_file1.txt 
+  498  vim vim_file1.txt 
+  499  whatis ls
+  500  whatis mkdir
+  501  whatis touch
+  502  cd ..
+  503  cd command_histories/
+  504  ls
+  505  date > day14.txt
+  506  history > day14.txt 
